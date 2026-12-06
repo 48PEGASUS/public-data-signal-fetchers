@@ -1,0 +1,24 @@
+# Secrets and local config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Dependencies and build output
+node_modules/
+dist/
+build/
+__pycache__/
+*.pyc
+.venv/
+
+# Generated data and reports
+data/
+lh/
+*.log
+
+# OS and editor files
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,3 @@
+# Standard library only for most scripts.
+# Optional: needed only to parse the Geopolitical Risk .xls files.
+xlrd==1.2.0
